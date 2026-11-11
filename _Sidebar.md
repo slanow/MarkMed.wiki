@@ -12,6 +12,7 @@
 ### Links Rápidos
 
 - [📥 Baixar Última Versão (Releases)](https://github.com/slanow/MarkMed/releases)
+- [💠 Apoiar via Pix](Apoiar-via-Pix)
 - [☕ Apoiar no Ko-fi](https://ko-fi.com/ronymarkmed)
 - [❤️ Apoiar no GitHub Sponsors](https://github.com/sponsors/slanow)
 - [📄 Página do Repositório](https://github.com/slanow/MarkMed)
