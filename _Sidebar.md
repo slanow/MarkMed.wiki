@@ -12,5 +12,6 @@
 ### Links Rápidos
 
 - [📥 Baixar Última Versão (Releases)](https://github.com/slanow/MarkMed/releases)
+- [❤️ Apoiar o MarkMed (GitHub Sponsors)](https://github.com/sponsors/slanow)
 - [📄 Página do Repositório](https://github.com/slanow/MarkMed)
 - [🐛 Reportar um Problema](https://github.com/slanow/MarkMed/issues)
