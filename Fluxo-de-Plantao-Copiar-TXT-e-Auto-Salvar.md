@@ -39,7 +39,15 @@ No MarkMed, use o recurso de texto comum:
 
 ---
 
-## 3. Temas Claro e Escuro
+## 3. Nome automático do arquivo e Barra Lateral
+
+- **Nome automático pela 1ª linha:** ao começar um prontuário digitando o nome do paciente na primeira linha, o MarkMed passa a sugerir e atualizar automaticamente o nome do arquivo no formato **`<Nome-Paciente>_YYYY-MM-DD_HH-mm.md`** (adicionando a data e hora de criação apenas no nome do arquivo salvo, sem poluir o texto da evolução).
+- **Barra lateral ativada + botão rápido:** a barra lateral com seus arquivos abertos e pastas já inicia visível e pode ser mostrada ou ocultada rapidamente pelo botão no canto superior esquerdo.
+- **Espaço livre no pendrive/disco:** na parte inferior da janela, uma barra discreta mostra a porcentagem de uso e o espaço disponível (além de avisar logo ao abrir caso o pendrive esteja quase cheio). Você pode ocultá-la a qualquer momento e reexibi-la em **Preferências → Geral**.
+
+---
+
+## 4. Temas Claro e Escuro
 
 O MarkMed mantém apenas dois modos visuais objetivos — **Claro** e **Escuro** — pensados para reduzir o cansaço visual:
 - **Claro:** ideal para consultórios e ambientes bem iluminados durante o dia.

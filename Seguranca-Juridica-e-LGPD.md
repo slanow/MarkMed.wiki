@@ -15,12 +15,12 @@ Um dos maiores problemas enfrentados por médicos em hospitais e clínicas é fi
 
 ## Cuidados essenciais com Sigilo Médico e LGPD
 
-O MarkMed salva seus documentos em texto simples (`.md`) no local que você escolher (pendrive ou computador) para garantir máxima rapidez e portabilidade — **o programa não aplica criptografia automática nos arquivos salvos**.
+O MarkMed salva seus documentos ativos em texto simples (`.md`) no local que você escolher (pendrive ou computador) para garantir máxima rapidez e portabilidade, e oferece um **Backup Criptografado com senha (`.mmbak` em AES-256-GCM)** integrado para proteger cópias enviadas à nuvem.
 
-Por isso, ao lidar com informações de saúde (dados sensíveis pela **LGPD** e protegidos pelo **sigilo médico**), siga estas boas práticas:
+Ao lidar com informações de saúde (dados sensíveis pela **LGPD** e protegidos pelo **sigilo médico**), siga estas boas práticas:
 
 - **Proteção física do pendrive:** nunca deixe o pendrive esquecido em computadores compartilhados de posto de enfermagem ou consultório. Sempre feche o programa e ejete o pendrive ao sair.
 - **Minimize identificação quando possível:** caso use os arquivos apenas como rascunho de apoio durante o plantão, avalie usar apenas **iniciais + número do leito/atendimento** no texto local, inserindo a identificação completa diretamente no sistema oficial do hospital.
 - **Conta Google protegida:** use uma conta com **senha forte e verificação em duas etapas (2FA)** obrigatória no Google Drive.
-- **Arquivo `.zip` com senha ou disco criptografado:** antes de subir cópias contendo dados identificáveis de pacientes para a nuvem, compacte a pasta em um **`.zip` com senha** (ou use um pendrive com BitLocker / criptografia do sistema operacional).
+- **Use o Backup Criptografado (`.mmbak`) para a nuvem:** gere seu pacote `.mmbak` com senha forte diretamente no MarkMed (ícone de cadeado na barra lateral ou **Arquivo → Backup Criptografado de Pacientes...**) antes de subir cópias para o Google Drive/OneDrive, mantendo a senha guardada com segurança para restaurar dentro do programa quando precisar.
 - **Lembrete legal:** os registros mantidos no MarkMed e no seu backup funcionam como **cópia de segurança e apoio profissional do médico**, não substituindo a obrigação de preencher o prontuário oficial da instituição de saúde onde o atendimento ocorre.

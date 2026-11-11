@@ -12,27 +12,28 @@ Baixe sempre a versão mais recente na página oficial:
 Na seção **Assets** da última versão, você encontrará dois formatos principais:
 
 ### Opção A: Usar direto do Pendrive (Recomendado para plantões)
-1. Baixe o arquivo com final **`-portable.exe`** (por exemplo, `markmed-win-x64-0.25.0-portable.exe`).
+1. Baixe o arquivo com final **`-portable.exe`** (por exemplo, `markmed-win-x64-0.26.0-portable.exe`).
 2. Conecte seu pendrive e crie uma pasta chamada **`MarkMed`**.
 3. Coloque o arquivo `.exe` portátil dentro dessa pasta.
-4. *(Importante)* Crie uma pasta vazia chamada **`markmed-user-data`** exatamente ao lado do executável `.exe`.
-5. Crie uma segunda pasta no pendrive chamada **`Prontuarios`** para guardar os arquivos das suas evoluções.
+4. Na primeira abertura, autorize o MarkMed a criar automaticamente as pastas ocultas **`.markmed-user-data`** e **`.markmed-imagens`** ao lado do `.exe` (ou consulte [Pastas e Configuração Inicial](Pastas-e-Configuracao-Inicial) para criar manualmente).
+5. Crie uma pasta no pendrive chamada **`Prontuarios`** para guardar os arquivos das suas evoluções.
 
 Exemplo da organização no pendrive:
 
 ```text
 📁 Meu_Pendrive/
 ├── 📁 MarkMed/
-│   ├── markmed-win-x64-0.25.0-portable.exe
-│   └── 📁 markmed-user-data/
+│   ├── markmed-win-x64-0.26.0-portable.exe
+│   ├── 📁 .markmed-user-data/
+│   └── 📁 .markmed-imagens/
 └── 📁 Prontuarios/
 ```
 
-**Por que criar a pasta `markmed-user-data`?**
-Quando o MarkMed encontra a pasta `markmed-user-data` ao lado do executável portátil, ele salva preferências (tema, configurações de auto-salvar, histórico) dentro do próprio pendrive — em vez de gravar dados no computador do hospital.
+**Por que usar a pasta `.markmed-user-data`?**
+Quando o MarkMed encontra a pasta `.markmed-user-data` (ou `markmed-user-data`) ao lado do executável portátil, ele salva preferências (tema, configurações de auto-salvar, histórico) dentro do próprio pendrive — em vez de gravar dados no computador do hospital.
 
 ### Opção B: Instalar no computador pessoal
-1. Baixe o arquivo com final **`-setup.exe`** (por exemplo, `markmed-win-x64-0.25.0-setup.exe`).
+1. Baixe o arquivo com final **`-setup.exe`** (por exemplo, `markmed-win-x64-0.26.0-setup.exe`).
 2. Dê dois cliques no instalador e siga os passos na tela.
 
 ---

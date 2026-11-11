@@ -15,9 +15,9 @@ Quem atende na linha de frente conhece a rotina dos **prontuários eletrônicos 
 O **MarkMed** resolve isso tirando o risco da sua digitação:
 
 1. **Você escreve offline**, sem depender da internet ou do servidor lento do hospital.
-2. **Seu texto é salvo automaticamente** (por tempo — de `1s` a `60s` — ou a cada tecla **`Enter`**).
+2. **Seu texto é salvo automaticamente** (por tempo — de `1s` a `60s` — ou a cada tecla **`Enter`**), com nome do arquivo definido automaticamente pela primeira linha (`<Nome-Paciente>_YYYY-MM-DD_HH-mm.md`).
 3. **Você cola no prontuário do hospital com 1 clique** usando o botão **`Copiar TXT`**, que remove formatações invisíveis e Markdown para evitar erros ao colar.
-4. **Tudo pode ficar em um pendrive**, pronto para abrir em qualquer computador, com **backup simples para o Google Drive** ao final do plantão.
+4. **Tudo pode ficar em um pendrive** com pastas ocultas (`.markmed-user-data` e `.markmed-imagens`), barra de espaço disponível no rodapé e **backup criptografado com senha (`.mmbak`)** pronto para subir ao Google Drive.
 
 ---
 
@@ -25,11 +25,12 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 
 | Guia | O que você vai encontrar |
 | :--- | :--- |
-| [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive) | Como baixar no Windows, Linux ou macOS e configurar a pasta `markmed-user-data` no pendrive. |
-| [⚡ Fluxo de Plantão](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar) | Como usar o **Auto-salvar** e o botão **Copiar TXT** no atendimento diário. |
+| [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive) | Como baixar no Windows, Linux ou macOS e usar o MarkMed no pendrive. |
+| [📂 Pastas e Configuração Inicial](Pastas-e-Configuracao-Inicial) | Como funcionam as pastas ocultas `.markmed-user-data` e `.markmed-imagens` (criação automática ou manual). |
+| [⚡ Fluxo de Plantão](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar) | Nome automático do paciente na 1ª linha, **Auto-salvar**, barra lateral, barra de espaço e botão **Copiar TXT**. |
 | [⌨️ Atalhos de Teclado](Atalhos-de-Teclado) | Lista completa de atalhos para Windows, Linux e macOS. |
-| [☁️ Backup no Google Drive](Backup-no-Google-Drive) | Minitutorial passo a passo para copiar suas evoluções do pendrive para a nuvem. |
-| [⚖️ Segurança Jurídica e LGPD](Seguranca-Juridica-e-LGPD) | Por que ter seus registros salvos protege sua atuação médica e como manter o sigilo dos dados. |
+| [☁️ Backup no Google Drive](Backup-no-Google-Drive) | Como criar backups criptografados com senha (`.mmbak`) no próprio MarkMed e enviar para a nuvem. |
+| [⚖️ Segurança Jurídica e LGPD](Seguranca-Juridica-e-LGPD) | Por que ter seus registros salvos e criptografados protege sua atuação médica. |
 | [❓ Perguntas Frequentes](Perguntas-Frequentes) | Respostas rápidas sobre formatos, temas Claro/Escuro, Mac bloqueando app e mais. |
 
 ---

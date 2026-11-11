@@ -11,8 +11,9 @@ Crie uma estrutura simples por **ano-mês** e por **data/plantão**. Isso facili
 ```text
 📁 Meu_Pendrive/
 ├── 📁 MarkMed/
-│   ├── markmed-win-x64-0.25.0-portable.exe
-│   └── 📁 markmed-user-data/
+│   ├── markmed-win-x64-0.26.0-portable.exe
+│   ├── 📁 .markmed-user-data/
+│   └── 📁 .markmed-imagens/
 └── 📁 Prontuarios/
     └── 📁 2026-11/
         ├── 📁 Plantao_10_11/
@@ -24,11 +25,16 @@ Crie uma estrutura simples por **ano-mês** e por **data/plantão**. Isso facili
 
 ---
 
-## Passo 2 — (Recomendado pela LGPD) Proteja com senha antes de subir
+## Passo 2 — (Recomendado pela LGPD) Gere um backup criptografado `.mmbak` dentro do MarkMed
 
-Se os arquivos contiverem **dados que identificam o paciente** (nome completo, CPF, prontuário), é uma ótima prática compactar a pasta do dia ou do mês em um **`.zip` com senha** (usando 7-Zip, WinRAR ou similar) antes de enviar para a nuvem.
+Se os arquivos contiverem **dados que identificam o paciente** (nome completo, CPF, prontuário), use o **Backup Criptografado** integrado do próprio MarkMed (disponível desde a versão `0.26.0`):
 
-Assim, mesmo que alguém acesse a nuvem indevidamente, o conteúdo permanece fechado por senha.
+1. Clique no ícone de **cadeado (Backup)** no rodapé da barra lateral esquerda *(ou em **Arquivo → Backup Criptografado de Pacientes...**)*.
+2. Selecione a pasta dos seus prontuários *(opcionalmente inclua a pasta de imagens e de configurações)*.
+3. Digite e confirme uma **senha forte** e salve o arquivo gerado com extensão **`.mmbak`** *(protegido com criptografia **AES-256-GCM**)*.
+4. Para restaurar depois (em outro computador ou quando precisar consultar), abra a mesma janela no MarkMed, vá na aba **Descriptografar / Restaurar**, escolha o arquivo `.mmbak` e informe a sua senha.
+
+Assim, mesmo que alguém acesse a nuvem indevidamente, seus prontuários permanecem protegidos por criptografia forte. *(Alternativamente, você também pode usar um `.zip` com senha pelo 7-Zip/WinRAR.)*
 
 ---
 
