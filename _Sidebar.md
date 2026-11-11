@@ -1,0 +1,16 @@
+### Navegação MarkMed
+
+- [🏠 Início](Home)
+- [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive)
+- [⚡ Fluxo de Plantão: Copiar TXT e Auto-salvar](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar)
+- [☁️ Backup no Google Drive](Backup-no-Google-Drive)
+- [⚖️ Segurança Jurídica e LGPD](Seguranca-Juridica-e-LGPD)
+- [❓ Perguntas Frequentes (FAQ)](Perguntas-Frequentes)
+
+---
+
+### Links Rápidos
+
+- [📥 Baixar Última Versão (Releases)](https://github.com/slanow/MarkMed/releases)
+- [📄 Página do Repositório](https://github.com/slanow/MarkMed)
+- [🐛 Reportar um Problema](https://github.com/slanow/MarkMed/issues)
