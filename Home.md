@@ -43,6 +43,35 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 
 ---
 
+## Como Criar Pastas e Novos Prontuários (Passo a Passo)
+
+### 1. Abra a sua pasta principal de atendimentos (ex.: `Prontuarios` no pendrive)
+1. Na barra lateral esquerda, clique no botão **Abrir Pasta** *(ou no ícone **`+`** no canto inferior da barra lateral, ou pelo menu **Arquivo → Abrir Pasta...**)*.
+2. Selecione a pasta do pendrive onde você guarda suas evoluções (por exemplo, `Prontuarios`).
+3. A partir daí, todas as suas pastas e arquivos aparecem organizados na barra lateral.
+
+### 2. Como criar pastas para organizar por mês ou plantão
+1. Na barra lateral esquerda, clique com o **botão direito** sobre a pasta principal (ou sobre qualquer subpasta).
+2. Clique em **Nova Pasta**.
+3. Digite o nome desejado *(por exemplo, `2026-11` ou `Plantao_11_11`)* e aperte **`Enter`**.
+4. Você pode repetir o processo para criar subpastas dentro de subpastas e organizar seus plantões, ambulatórios ou enfermarias.
+
+### 3. Como criar um novo prontuário
+Você pode criar um prontuário novo de **dois jeitos**:
+
+- **Jeito mais rápido (com nome automático do paciente):**
+  1. Com sua pasta de atendimento aberta na barra lateral, abra uma aba em branco apertando **`Ctrl + T`** *(no Mac, **`Cmd + T`**)* ou clicando em **Arquivo → Nova Aba**.
+  2. Na **primeira linha** do documento, digite o **nome do paciente** *(ou iniciais + leito, se preferir)*.
+  3. Ao apertar **`Enter`** ou pausar a digitação por cerca de 1,5 segundo, o MarkMed já cria/renomeia o arquivo automaticamente na pasta aberta como **`Nome-do-Paciente_AAAA-MM-DD_HH-mm.md`** — com a data e a hora no nome do arquivo sem sujar o texto da evolução.
+  4. *(Se você não tiver nenhuma pasta aberta na barra lateral, basta digitar normalmente e apertar **`Ctrl + S`** / **`Cmd + S`** ao salvar: o nome sugerido já virá preenchido nesse padrão.)*
+
+- **Criando direto em uma subpasta específica da barra lateral:**
+  1. Clique com o **botão direito** sobre a pasta desejada na barra lateral *(ex.: `Plantao_11_11`)*.
+  2. Escolha **Novo Arquivo**, digite um nome temporário ou inicial *(ex.: `paciente1`)* e aperte **`Enter`**.
+  3. Ao abrir o arquivo e digitar o nome completo do paciente na **primeira linha**, o MarkMed também atualiza automaticamente o nome do arquivo para **`Nome-do-Paciente_AAAA-MM-DD_HH-mm.md`**.
+
+---
+
 ## Por onde começar?
 
 | Guia | O que você vai encontrar |
