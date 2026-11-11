@@ -35,8 +35,23 @@ Exemplo da organização no pendrive:
 Quando o MarkMed encontra a pasta `.markmed-user-data` (ou `markmed-user-data`) ao lado do executável portátil, ele salva preferências (tema, configurações de auto-salvar, histórico) dentro do próprio pendrive — em vez de gravar dados no computador do hospital.
 
 ### Opção B: Instalar no computador pessoal
-1. Baixe o arquivo com final **`-setup.exe`** (por exemplo, `markmed-win-x64-0.26.0-setup.exe`).
+1. Baixe o arquivo com final **`-setup.exe`** (por exemplo, `markmed-win-x64-0.26.2-setup.exe`).
 2. Dê dois cliques no instalador e siga os passos na tela.
+
+### Aviso "O Windows protegeu o computador" (Fornecedor desconhecido / SmartScreen)
+Como o MarkMed é um programa gratuito e de código aberto (sem certificado comercial pago da Microsoft), na **primeira vez** que você abrir o `.exe` em um computador Windows, pode aparecer uma janela azul do **Microsoft Defender SmartScreen** dizendo *"O Windows protegeu o computador — Fornecedor desconhecido"*.
+
+Para abrir normalmente em 2 cliques:
+1. Clique no link **Mais informações** (*More info*).
+2. Clique no botão **Executar assim mesmo** (*Run anyway*).
+
+Nas próximas aberturas naquele computador, o Windows já reconhecerá o aplicativo e abrirá diretamente.
+
+### Desmontagem e ejeção segura ao fechar (`umount`)
+Ao fechar o MarkMed enquanto utiliza arquivos ou configurações no pendrive, o programa pergunta se você deseja **Desmontar Pendrive e Sair**:
+- **Evita corrupção de arquivos:** garante que todos os dados pendentes sejam gravados fisicamente na memória do pendrive antes de você puxá-lo da porta USB.
+- **Protege o sigilo médico:** lembra você de retirar o pendrive do computador do hospital ao terminar o plantão.
+- *(Se preferir não receber esse aviso, basta marcar "Não perguntar novamente" na janela ou desativar a opção em **Preferências → Geral**.)*
 
 ---
 

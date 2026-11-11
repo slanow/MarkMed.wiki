@@ -24,16 +24,19 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 ## Principais Funções do Aplicativo
 
 ### ⚡ Agilidade no Plantão e na Evolução
-- **Botão `Copiar TXT` (texto limpo):** na barra superior, menu *Editar* ou clique direito, converte a evolução inteira (ou apenas o trecho selecionado) em texto simples sem símbolos de Markdown nem formatação escondida que trava caixas de texto hospitalares.
+- **Botão `Copiar TXT` (texto limpo e sem espaçamento duplo):** na barra superior, menu *Editar* ou clique direito, converte a evolução inteira (ou apenas o trecho selecionado) em texto simples com quebra de linha simples entre parágrafos — sem símbolos de Markdown nem linhas em branco extras ao colar no sistema do hospital.
 - **Auto-salvar flexível (por tempo ou ao apertar `Enter`):** salve automaticamente a cada `1s`, `3s`, `5s`, `10s`, `30s` ou `60s`, ou ative o salvamento instantâneo **sempre que apertar `Enter`**.
-- **Nome do arquivo automático pelo paciente:** ao digitar o nome/iniciais do paciente na primeira linha do prontuário, o arquivo é sugerido e salvo automaticamente no padrão `<Nome-Paciente>_AAAA-MM-DD_HH-mm.md` (mantendo data e hora no nome do arquivo sem poluir o texto).
+- **Nome do arquivo automático pelo paciente:** ao digitar o nome/iniciais do paciente na primeira linha do prontuário, o arquivo é sugerido e salvo automaticamente no padrão `<Nome-Paciente>_AAAA-MM-DD_HH-mm.md` (mantendo data e hora no nome do arquivo sem poluir o texto), e a barra superior exibe apenas o nome do arquivo sem poluir a tela com o caminho das pastas.
+- **Corretor ortográfico ativo por padrão no idioma do sistema:** já vem ligado automaticamente em português (`pt-BR`) ou no idioma do seu computador.
+- **Atalho `Ctrl + P` (`Cmd + P`) para Imprimir:** imprima rapidamente qualquer evolução ou receita com `Ctrl + P` (e use `Ctrl + Alt + P` para abertura rápida de arquivos).
 - **Formatação limpa em tempo real:** crie títulos, listas, checklists de pendências, tabelas, negrito/itálico, imagens e fórmulas enquanto vê o texto pronto na tela (ou alterne para modo Código-Fonte quando quiser).
 - **Modos de concentração e leitura:** use os modos **Foco** (destaca o parágrafo atual), **Máquina de Escrever** (mantém a linha centralizada) e **Somente Leitura** para revisar condutas sem alterar nada por engano.
 
 ### 💾 Modo Pendrive e Organização
 - **100% offline e portátil:** rode direto de um pendrive em **Windows** (`-portable.exe`), **Linux** (`.AppImage`) ou **macOS** sem precisar instalar nada nem deixar rastro no computador do hospital *(compatível inclusive com pendrives **exFAT** e **FAT32**)*.
-- **Configuração automática de pastas ocultas:** na primeira abertura, o MarkMed solicita autorização para criar `.markmed-user-data` (preferências e histórico) e `.markmed-imagens` (imagens coladas nos prontuários) já configuradas como ocultas.
-- **Barra lateral de prontuários:** já inicia ativada para navegar entre pastas de plantões e abas abertas, com botão rápido de **Mostrar/Ocultar** na barra superior.
+- **Configuração automática de pastas ocultas (sem fechar o app):** na primeira abertura, o MarkMed solicita autorização para criar `.markmed-user-data` (preferências e histórico) e `.markmed-imagens` (imagens coladas nos prontuários) e já passa a usá-las imediatamente na mesma sessão.
+- **Auto-ejetar / desmontar (`umount`) o pendrive ao fechar:** ao encerrar o MarkMed usando um pendrive, o programa explica as vantagens (evitar corrupção de arquivos e lembrar você de remover o pendrive do PC do hospital) e permite desmontar e sair com 1 clique *(desativável em Preferências → Geral)*.
+- **Barra lateral com botões rápidos (`Abrir Pasta`, `Criar Pasta`, `Criar Arquivo`):** crie novas pastas e prontuários com 1 clique diretamente na tela inicial da barra lateral ou nos botões `+` ao lado do nome da pasta aberta.
 - **Aviso e barra de espaço livre do pendrive:** verifica o armazenamento logo ao abrir para alertar se houver pouco espaço disponível e exibe uma barra discreta no rodapé com porcentagem e valores livres/totais (com opção de ocultar).
 
 ### 🔐 Segurança, Backup e Visual
@@ -46,15 +49,14 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 ## Como Criar Pastas e Novos Prontuários (Passo a Passo)
 
 ### 1. Abra a sua pasta principal de atendimentos (ex.: `Prontuarios` no pendrive)
-1. Na barra lateral esquerda, clique no botão **Abrir Pasta** *(ou no ícone **`+`** no canto inferior da barra lateral, ou pelo menu **Arquivo → Abrir Pasta...**)*.
-2. Selecione a pasta do pendrive onde você guarda suas evoluções (por exemplo, `Prontuarios`).
+1. Na barra lateral esquerda, você verá os botões **Abrir Pasta**, **Criar Pasta** e **Criar Arquivo** *(ou o ícone **`+`** no canto inferior da barra lateral, ou pelo menu **Arquivo → Abrir Pasta...**)*.
+2. Clique em **Abrir Pasta** e selecione a pasta do pendrive onde você guarda suas evoluções (por exemplo, `Prontuarios`) — ou clique direto em **Criar Pasta** / **Criar Arquivo** para abrir a pasta e já iniciar a criação imediatamente.
 3. A partir daí, todas as suas pastas e arquivos aparecem organizados na barra lateral.
 
 ### 2. Como criar pastas para organizar por mês ou plantão
-1. Na barra lateral esquerda, clique com o **botão direito** sobre a pasta principal (ou sobre qualquer subpasta).
-2. Clique em **Nova Pasta**.
-3. Digite o nome desejado *(por exemplo, `2026-11` ou `Plantao_11_11`)* e aperte **`Enter`**.
-4. Você pode repetir o processo para criar subpastas dentro de subpastas e organizar seus plantões, ambulatórios ou enfermarias.
+1. Na barra lateral esquerda, clique no ícone de **Nova Pasta** ao lado do nome da pasta aberta *(ou clique com o **botão direito** sobre qualquer pasta e escolha **Nova Pasta**)*.
+2. Digite o nome desejado *(por exemplo, `2026-11` ou `Plantao_11_11`)* e aperte **`Enter`**.
+3. Você pode repetir o processo para criar subpastas dentro de subpastas e organizar seus plantões, ambulatórios ou enfermarias.
 
 ### 3. Como criar um novo prontuário
 Você pode criar um prontuário novo de **dois jeitos**:
@@ -65,9 +67,9 @@ Você pode criar um prontuário novo de **dois jeitos**:
   3. Ao apertar **`Enter`** ou pausar a digitação por cerca de 1,5 segundo, o MarkMed já cria/renomeia o arquivo automaticamente na pasta aberta como **`Nome-do-Paciente_AAAA-MM-DD_HH-mm.md`** — com a data e a hora no nome do arquivo sem sujar o texto da evolução.
   4. *(Se você não tiver nenhuma pasta aberta na barra lateral, basta digitar normalmente e apertar **`Ctrl + S`** / **`Cmd + S`** ao salvar: o nome sugerido já virá preenchido nesse padrão.)*
 
-- **Criando direto em uma subpasta específica da barra lateral:**
-  1. Clique com o **botão direito** sobre a pasta desejada na barra lateral *(ex.: `Plantao_11_11`)*.
-  2. Escolha **Novo Arquivo**, digite um nome temporário ou inicial *(ex.: `paciente1`)* e aperte **`Enter`**.
+- **Criando direto pelo botão da barra lateral ou em uma subpasta:**
+  1. Clique no ícone de **Criar Arquivo** ao lado do nome da pasta aberta *(ou clique com o **botão direito** sobre a subpasta desejada, ex.: `Plantao_11_11`, e escolha **Novo Arquivo**)*.
+  2. Digite um nome temporário ou inicial *(ex.: `paciente1`)* e aperte **`Enter`**.
   3. Ao abrir o arquivo e digitar o nome completo do paciente na **primeira linha**, o MarkMed também atualiza automaticamente o nome do arquivo para **`Nome-do-Paciente_AAAA-MM-DD_HH-mm.md`**.
 
 ---

@@ -27,4 +27,10 @@ xattr -d com.apple.quarantine /Applications/MarkMed.app
 ```
 
 ### 7. Como mantenho minhas configurações dentro do próprio pendrive?
-Basta criar uma pasta vazia chamada **`markmed-user-data`** exatamente na **mesma pasta** onde está o arquivo portátil do MarkMed (`markmed-win-x64-...-portable.exe` no Windows ou `.AppImage` no Linux). Veja os detalhes em [Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive).
+Na primeira abertura, basta autorizar o MarkMed a criar automaticamente as pastas ocultas **`.markmed-user-data`** e **`.markmed-imagens`** ao lado do arquivo portátil (`markmed-win-x64-...-portable.exe` no Windows ou `.AppImage` no Linux). As pastas são ativadas na hora, sem precisar fechar ou reiniciar o aplicativo. Veja os detalhes em [Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive).
+
+### 8. No Windows apareceu "O Windows protegeu o computador (Fornecedor desconhecido)". É seguro abrir?
+**Sim.** Esse aviso do *Microsoft Defender SmartScreen* aparece em todo programa gratuito e de código aberto que não possui certificado comercial pago da Microsoft. Basta clicar em **Mais informações** e, em seguida, no botão **Executar assim mesmo**.
+
+### 9. Como funciona o aviso de desmontar/ejetar o pendrive ao fechar o MarkMed?
+Quando o MarkMed detecta que você está usando um pendrive, ao fechar o programa ele oferece o botão **Desmontar Pendrive e Sair**. Isso sincroniza os arquivos na memória flash (evitando corrupção) e desmonta/ejeta a unidade com segurança para você retirar o pendrive do computador do hospital. Você pode ativar ou desativar esse aviso a qualquer momento em **Preferências → Geral**.

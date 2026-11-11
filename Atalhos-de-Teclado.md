@@ -15,7 +15,8 @@ Esta página reúne os atalhos padrão do **MarkMed** para **Windows**, **Linux*
 | Colar como texto simples | `Ctrl + Shift + V` | `Ctrl + Shift + V` | `Cmd + Shift + V` |
 | Novo arquivo (nova aba) | `Ctrl + T` | `Ctrl + T` | `Cmd + T` |
 | Abrir arquivo | `Ctrl + O` | `Ctrl + O` | `Cmd + O` |
-| Abertura rápida de arquivo | `Ctrl + P` | `Ctrl + P` | `Cmd + P` |
+| Imprimir prontuário | `Ctrl + P` | `Ctrl + P` | `Cmd + P` |
+| Abertura rápida de arquivo | `Ctrl + Alt + P` | `Ctrl + Alt + P` | `Cmd + Option + P` |
 | Buscar no texto | `Ctrl + F` | `Ctrl + F` | `Cmd + F` |
 | Paleta de comandos | `Ctrl + Shift + P` | `Ctrl + Shift + P` | `Cmd + Shift + P` |
 | Exportar para PDF | `Ctrl + Alt + E` | `Ctrl + Alt + E` | `Ctrl + Alt + E` |
@@ -30,7 +31,8 @@ Esta página reúne os atalhos padrão do **MarkMed** para **Windows**, **Linux*
 | Nova aba | `Ctrl + T` | `Ctrl + T` | `Cmd + T` |
 | Abrir arquivo | `Ctrl + O` | `Ctrl + O` | `Cmd + O` |
 | Abrir pasta | `Ctrl + Shift + O` | `Ctrl + Shift + O` | `Cmd + Shift + O` |
-| Abertura rápida | `Ctrl + P` | `Ctrl + P` | `Cmd + P` |
+| Imprimir | `Ctrl + P` | `Ctrl + P` | `Cmd + P` |
+| Abertura rápida | `Ctrl + Alt + P` | `Ctrl + Alt + P` | `Cmd + Option + P` |
 | Abertura rápida recente | — | — | `Control + R` |
 | Salvar | `Ctrl + S` | `Ctrl + S` | `Cmd + S` |
 | Salvar como... | `Ctrl + Shift + S` | `Ctrl + Shift + S` | `Cmd + Shift + S` |
