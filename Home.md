@@ -27,6 +27,7 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 | :--- | :--- |
 | [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive) | Como baixar no Windows, Linux ou macOS e configurar a pasta `markmed-user-data` no pendrive. |
 | [⚡ Fluxo de Plantão](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar) | Como usar o **Auto-salvar** e o botão **Copiar TXT** no atendimento diário. |
+| [⌨️ Atalhos de Teclado](Atalhos-de-Teclado) | Lista completa de atalhos para Windows, Linux e macOS. |
 | [☁️ Backup no Google Drive](Backup-no-Google-Drive) | Minitutorial passo a passo para copiar suas evoluções do pendrive para a nuvem. |
 | [⚖️ Segurança Jurídica e LGPD](Seguranca-Juridica-e-LGPD) | Por que ter seus registros salvos protege sua atuação médica e como manter o sigilo dos dados. |
 | [❓ Perguntas Frequentes](Perguntas-Frequentes) | Respostas rápidas sobre formatos, temas Claro/Escuro, Mac bloqueando app e mais. |

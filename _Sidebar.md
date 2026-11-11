@@ -3,6 +3,7 @@
 - [🏠 Início](Home)
 - [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive)
 - [⚡ Fluxo de Plantão: Copiar TXT e Auto-salvar](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar)
+- [⌨️ Atalhos de Teclado](Atalhos-de-Teclado)
 - [☁️ Backup no Google Drive](Backup-no-Google-Drive)
 - [⚖️ Segurança Jurídica e LGPD](Seguranca-Juridica-e-LGPD)
 - [❓ Perguntas Frequentes (FAQ)](Perguntas-Frequentes)
