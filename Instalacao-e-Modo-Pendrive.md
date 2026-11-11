@@ -5,6 +5,8 @@ O **MarkMed** funciona em **Windows**, **Linux** e **macOS**, e pode ser usado t
 Baixe sempre a versão mais recente na página oficial:
 👉 **[https://github.com/slanow/MarkMed/releases](https://github.com/slanow/MarkMed/releases)**
 
+> **Formato do pendrive:** recomendamos usar o pendrive formatado em **`exFAT`** para funcionar sem limitações entre Windows, Linux e macOS. Veja o guia completo em [Como Formatar o Pendrive (exFAT)](Como-Formatar-o-Pendrive-em-exFAT).
+
 ---
 
 ## 1. Windows

@@ -26,6 +26,7 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 | Guia | O que você vai encontrar |
 | :--- | :--- |
 | [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive) | Como baixar no Windows, Linux ou macOS e usar o MarkMed no pendrive. |
+| [🔌 Como Formatar o Pendrive (exFAT)](Como-Formatar-o-Pendrive-em-exFAT) | Qual sistema de arquivos funciona em Windows, Linux e Mac e passo a passo para formatar. |
 | [📂 Pastas e Configuração Inicial](Pastas-e-Configuracao-Inicial) | Como funcionam as pastas ocultas `.markmed-user-data` e `.markmed-imagens` (criação automática ou manual). |
 | [⚡ Fluxo de Plantão](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar) | Nome automático do paciente na 1ª linha, **Auto-salvar**, barra lateral, barra de espaço e botão **Copiar TXT**. |
 | [⌨️ Atalhos de Teclado](Atalhos-de-Teclado) | Lista completa de atalhos para Windows, Linux e macOS. |

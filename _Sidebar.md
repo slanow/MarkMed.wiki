@@ -2,6 +2,7 @@
 
 - [🏠 Início](Home)
 - [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive)
+- [🔌 Como Formatar o Pendrive (exFAT)](Como-Formatar-o-Pendrive-em-exFAT)
 - [📂 Pastas e Configuração Inicial](Pastas-e-Configuracao-Inicial)
 - [⚡ Fluxo de Plantão: Copiar TXT e Auto-salvar](Fluxo-de-Plantao-Copiar-TXT-e-Auto-Salvar)
 - [⌨️ Atalhos de Teclado](Atalhos-de-Teclado)
