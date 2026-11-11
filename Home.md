@@ -21,6 +21,28 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 
 ---
 
+## Principais Funções do Aplicativo
+
+### ⚡ Agilidade no Plantão e na Evolução
+- **Botão `Copiar TXT` (texto limpo):** na barra superior, menu *Editar* ou clique direito, converte a evolução inteira (ou apenas o trecho selecionado) em texto simples sem símbolos de Markdown nem formatação escondida que trava caixas de texto hospitalares.
+- **Auto-salvar flexível (por tempo ou ao apertar `Enter`):** salve automaticamente a cada `1s`, `3s`, `5s`, `10s`, `30s` ou `60s`, ou ative o salvamento instantâneo **sempre que apertar `Enter`**.
+- **Nome do arquivo automático pelo paciente:** ao digitar o nome/iniciais do paciente na primeira linha do prontuário, o arquivo é sugerido e salvo automaticamente no padrão `<Nome-Paciente>_AAAA-MM-DD_HH-mm.md` (mantendo data e hora no nome do arquivo sem poluir o texto).
+- **Formatação limpa em tempo real:** crie títulos, listas, checklists de pendências, tabelas, negrito/itálico, imagens e fórmulas enquanto vê o texto pronto na tela (ou alterne para modo Código-Fonte quando quiser).
+- **Modos de concentração e leitura:** use os modos **Foco** (destaca o parágrafo atual), **Máquina de Escrever** (mantém a linha centralizada) e **Somente Leitura** para revisar condutas sem alterar nada por engano.
+
+### 💾 Modo Pendrive e Organização
+- **100% offline e portátil:** rode direto de um pendrive em **Windows** (`-portable.exe`), **Linux** (`.AppImage`) ou **macOS** sem precisar instalar nada nem deixar rastro no computador do hospital *(compatível inclusive com pendrives **exFAT** e **FAT32**)*.
+- **Configuração automática de pastas ocultas:** na primeira abertura, o MarkMed solicita autorização para criar `.markmed-user-data` (preferências e histórico) e `.markmed-imagens` (imagens coladas nos prontuários) já configuradas como ocultas.
+- **Barra lateral de prontuários:** já inicia ativada para navegar entre pastas de plantões e abas abertas, com botão rápido de **Mostrar/Ocultar** na barra superior.
+- **Aviso e barra de espaço livre do pendrive:** verifica o armazenamento logo ao abrir para alertar se houver pouco espaço disponível e exibe uma barra discreta no rodapé com porcentagem e valores livres/totais (com opção de ocultar).
+
+### 🔐 Segurança, Backup e Visual
+- **Backup criptografado com senha (`.mmbak`) integrado:** gere pacotes protegidos por senha com criptografia **AES-256-GCM** das suas evoluções e imagens para enviar ao Google Drive em conformidade com a LGPD, e descriptografe/restaure dentro do próprio programa (ícone de cadeado na barra lateral ou menu *Arquivo*).
+- **Formato aberto e duradouro (`.md`):** seus arquivos ativos ficam salvos em texto puro Markdown, legíveis em qualquer computador ou celular mesmo daqui a décadas, com exportação rápida para **PDF** e **HTML**.
+- **Temas Claro e Escuro:** interface pensada para uso confortável tanto em consultórios iluminados quanto em plantões noturnos (com opção de seguir automaticamente o tema do sistema).
+
+---
+
 ## Por onde começar?
 
 | Guia | O que você vai encontrar |
