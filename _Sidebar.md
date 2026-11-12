@@ -2,6 +2,7 @@
 
 - [🏠 Início](Home)
 - [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive)
+- [🛡️ Avisos de Segurança no Windows](Avisos-de-Seguranca-no-Windows)
 - [🔌 Como Formatar o Pendrive (exFAT)](Como-Formatar-o-Pendrive-em-exFAT)
 - [⏏️ Como Ejetar o Pendrive com Segurança](Ejetar-Pendrive-com-Seguranca)
 - [📂 Pastas e Configuração Inicial](Pastas-e-Configuracao-Inicial)

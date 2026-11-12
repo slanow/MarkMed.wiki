@@ -38,20 +38,15 @@ Quando o MarkMed encontra a pasta `.markmed-user-data` (ou `markmed-user-data`) 
 1. Baixe o arquivo com final **`-setup.exe`** (por exemplo, `markmed-win-x64-0.26.2-setup.exe`).
 2. Dê dois cliques no instalador e siga os passos na tela.
 
-### Aviso "O Windows protegeu o computador" (Fornecedor desconhecido / SmartScreen)
-Como o MarkMed é um programa gratuito e de código aberto (sem certificado comercial pago da Microsoft), na **primeira vez** que você abrir o `.exe` em um computador Windows, pode aparecer uma janela azul do **Microsoft Defender SmartScreen** dizendo *"O Windows protegeu o computador — Fornecedor desconhecido"*.
+### Avisos de Segurança no Windows (Aviso Amarelo e SmartScreen)
+Como o MarkMed é um programa comunitário de código aberto, o Windows pode exibir dois alertas na primeira vez:
+1. **Aviso Amarelo ("Talvez esses arquivos sejam prejudiciais"):** clique com o botão direito no `.exe` → **Propriedades** → na aba **Geral**, marque a opção **Desbloquear** e clique em **OK**.
+2. **Tela Azul do SmartScreen ("O Windows protegeu o computador"):** clique em **Mais informações** e depois em **Executar assim mesmo**.
 
-Para abrir normalmente em 2 cliques:
-1. Clique no link **Mais informações** (*More info*).
-2. Clique no botão **Executar assim mesmo** (*Run anyway*).
+👉 Veja o guia visual completo e detalhado em: **[Avisos de Segurança no Windows: Como Desbloquear e Abrir](Avisos-de-Seguranca-no-Windows)**.
 
-Nas próximas aberturas naquele computador, o Windows já reconhecerá o aplicativo e abrirá diretamente.
-
-### Desmontagem e ejeção segura ao fechar (`umount`)
-Ao fechar o MarkMed enquanto utiliza arquivos ou configurações no pendrive, o programa pergunta se você deseja **Desmontar Pendrive e Sair**:
-- **Evita corrupção de arquivos:** garante que todos os dados pendentes sejam gravados fisicamente na memória do pendrive antes de você puxá-lo da porta USB.
-- **Protege o sigilo médico:** lembra você de retirar o pendrive do computador do hospital ao terminar o plantão.
-- *(Se preferir não receber esse aviso, basta marcar "Não perguntar novamente" na janela ou desativar a opção em **Preferências → Geral**.)*
+### Ejeção segura ao fechar
+Ao fechar o MarkMed enquanto utiliza arquivos ou configurações no pendrive, o programa exibe um lembrete seguro para ejetar a unidade no sistema operacional antes de puxá-la da porta USB. Consulte o guia [Como Ejetar o Pendrive com Segurança](Ejetar-Pendrive-com-Seguranca).
 
 ---
 
