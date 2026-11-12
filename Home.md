@@ -29,7 +29,7 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 - **Nome do arquivo automático pelo paciente:** ao digitar o nome/iniciais do paciente na primeira linha do prontuário, o arquivo é sugerido e salvo automaticamente no padrão `<Nome-Paciente>_AAAA-MM-DD_HH-mm.md` (mantendo data e hora no nome do arquivo sem poluir o texto), e a barra superior exibe apenas o nome do arquivo sem poluir a tela com o caminho das pastas.
 - **Corretor ortográfico ativo por padrão no idioma do sistema:** já vem ligado automaticamente em português (`pt-BR`) ou no idioma do seu computador.
 - **Atalho `Ctrl + P` (`Cmd + P`) para Imprimir:** imprima rapidamente qualquer evolução ou receita com `Ctrl + P` (e use `Ctrl + Alt + P` para abertura rápida de arquivos).
-- **Formatação limpa em tempo real:** crie títulos, listas, checklists de pendências, tabelas, negrito/itálico, imagens e fórmulas enquanto vê o texto pronto na tela (ou alterne para modo Código-Fonte quando quiser) — consulte nosso [Tutorial Completo de Markdown para Leigos](Tutorial-de-Markdown).
+- **Formatação limpa em tempo real:** crie títulos, listas, checklists de pendências, tabelas, negrito/itálico, imagens e fórmulas enquanto vê o texto pronto na tela (ou alterne para modo Código-Fonte quando quiser) — consulte nosso [Tutorial Completo de Markdown](Tutorial-de-Markdown).
 - **Modos de concentração e leitura:** use os modos **Foco** (destaca o parágrafo atual), **Máquina de Escrever** (mantém a linha centralizada) e **Somente Leitura** para revisar condutas sem alterar nada por engano.
 
 ### 💾 Modo Pendrive e Organização
