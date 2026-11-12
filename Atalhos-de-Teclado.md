@@ -13,7 +13,7 @@ Esta página reúne os atalhos padrão do **MarkMed** para **Windows**, **Linux*
 | Salvar arquivo | `Ctrl + S` | `Ctrl + S` | `Cmd + S` |
 | Copiar texto limpo (sem Markdown) | Botão **`Copiar TXT`** na barra ou menu *Editar* | Botão **`Copiar TXT`** na barra ou menu *Editar* | Botão **`Copiar TXT`** na barra ou menu *Editar* |
 | Colar como texto simples | `Ctrl + Shift + V` | `Ctrl + Shift + V` | `Cmd + Shift + V` |
-| Novo arquivo (nova aba) | `Ctrl + T` | `Ctrl + T` | `Cmd + T` |
+| Novo arquivo | `Ctrl + T` | `Ctrl + T` | `Cmd + T` |
 | Abrir arquivo | `Ctrl + O` | `Ctrl + O` | `Cmd + O` |
 | Imprimir prontuário | `Ctrl + P` | `Ctrl + P` | `Cmd + P` |
 | Abertura rápida de arquivo | `Ctrl + Alt + P` | `Ctrl + Alt + P` | `Cmd + Option + P` |
@@ -28,7 +28,7 @@ Esta página reúne os atalhos padrão do **MarkMed** para **Windows**, **Linux*
 | Comando | Windows | Linux | macOS |
 | :--- | :--- | :--- | :--- |
 | Nova janela | `Ctrl + N` | `Ctrl + N` | `Cmd + N` |
-| Nova aba | `Ctrl + T` | `Ctrl + T` | `Cmd + T` |
+| Novo arquivo | `Ctrl + T` | `Ctrl + T` | `Cmd + T` |
 | Abrir arquivo | `Ctrl + O` | `Ctrl + O` | `Cmd + O` |
 | Abrir pasta | `Ctrl + Shift + O` | `Ctrl + Shift + O` | `Cmd + Shift + O` |
 | Imprimir | `Ctrl + P` | `Ctrl + P` | `Cmd + P` |

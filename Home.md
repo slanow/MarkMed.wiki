@@ -49,8 +49,8 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 ## Como Criar Pastas e Novos Prontuários (Passo a Passo)
 
 ### 1. Abra a sua pasta principal de atendimentos (ex.: `Prontuarios` no pendrive)
-1. Na barra lateral esquerda, você verá os botões **Abrir Pasta**, **Criar Pasta** e **Criar Arquivo** *(ou o ícone **`+`** no canto inferior da barra lateral, ou pelo menu **Arquivo → Abrir Pasta...**)*.
-2. Clique em **Abrir Pasta** e selecione a pasta do pendrive onde você guarda suas evoluções (por exemplo, `Prontuarios`) — ou clique direto em **Criar Pasta** / **Criar Arquivo** para abrir a pasta e já iniciar a criação imediatamente.
+1. Na barra lateral esquerda, você verá os botões **Abrir Pasta**, **Nova Pasta** e **Criar Arquivo** *(ou o ícone **`+`** no canto inferior da barra lateral, ou pelo menu **Arquivo → Abrir Pasta...**)*.
+2. Clique em **Criar Arquivo** para começar um novo prontuário em branco na hora *(igual ao atalho **`Ctrl + T`**)*, ou clique em **Abrir Pasta** / **Nova Pasta** para abrir a pasta do pendrive onde você guarda suas evoluções (por exemplo, `Prontuarios`).
 3. A partir daí, todas as suas pastas e arquivos aparecem organizados na barra lateral.
 
 ### 2. Como criar pastas para organizar por mês ou plantão
@@ -62,7 +62,7 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 Você pode criar um prontuário novo de **dois jeitos**:
 
 - **Jeito mais rápido (com nome automático do paciente):**
-  1. Com sua pasta de atendimento aberta na barra lateral, abra uma aba em branco apertando **`Ctrl + T`** *(no Mac, **`Cmd + T`**)* ou clicando em **Arquivo → Nova Aba**.
+  1. Com sua pasta de atendimento aberta na barra lateral, abra um arquivo em branco apertando **`Ctrl + T`** *(no Mac, **`Cmd + T`**)*, clicando no botão **Criar Arquivo** ou em **Arquivo → Novo Arquivo**.
   2. Na **primeira linha** do documento, digite o **nome do paciente** *(ou iniciais + leito, se preferir)*.
   3. Ao apertar **`Enter`** ou pausar a digitação por cerca de 1,5 segundo, o MarkMed já cria/renomeia o arquivo automaticamente na pasta aberta como **`Nome-do-Paciente_AAAA-MM-DD_HH-mm.md`** — com a data e a hora no nome do arquivo sem sujar o texto da evolução.
   4. *(Se você não tiver nenhuma pasta aberta na barra lateral, basta digitar normalmente e apertar **`Ctrl + S`** / **`Cmd + S`** ao salvar: o nome sugerido já virá preenchido nesse padrão.)*
