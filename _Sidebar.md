@@ -1,7 +1,7 @@
 ### Navegação MarkMed
 
 - [🏠 Início](Home)
-- [📝 Tutorial de Markdown (Para Leigos)](Tutorial-de-Markdown)
+- [📝 Tutorial de Markdown](Tutorial-de-Markdown)
 - [💾 Instalação e Modo Pendrive](Instalacao-e-Modo-Pendrive)
 - [🛡️ Avisos de Segurança no Windows](Avisos-de-Seguranca-no-Windows)
 - [🔌 Como Formatar o Pendrive (exFAT)](Como-Formatar-o-Pendrive-em-exFAT)
