@@ -35,8 +35,8 @@ O **MarkMed** resolve isso tirando o risco da sua digitação:
 ### 💾 Modo Pendrive e Organização
 - **100% offline e portátil:** rode direto de um pendrive em **Windows** (`-portable.exe`), **Linux** (`.AppImage`) ou **macOS** sem precisar instalar nada nem deixar rastro no computador do hospital *(compatível inclusive com pendrives **exFAT** e **FAT32**)*.
 - **Configuração automática de pastas ocultas (sem fechar o app):** na primeira abertura, o MarkMed solicita autorização para criar `.markmed-user-data` (preferências e histórico) e `.markmed-imagens` (imagens coladas nos prontuários) e já passa a usá-las imediatamente na mesma sessão.
-- **Auto-ejetar / desmontar (`umount`) o pendrive ao fechar:** ao encerrar o MarkMed usando um pendrive, o programa explica as vantagens (evitar corrupção de arquivos e lembrar você de remover o pendrive do PC do hospital) e permite desmontar e sair com 1 clique *(desativável em Preferências → Geral)*.
-- **Barra lateral com botões rápidos (`Abrir Pasta`, `Criar Pasta`, `Criar Arquivo`):** crie novas pastas e prontuários com 1 clique diretamente na tela inicial da barra lateral ou nos botões `+` ao lado do nome da pasta aberta.
+- **Lembrete para ejetar o pendrive ao fechar:** ao encerrar o MarkMed utilizando um pendrive, o programa exibe um lembrete amigável para que você ejete o dispositivo com segurança pelo sistema operacional (com link direto para o tutorial e opção de não mostrar novamente).
+- **Barra lateral com botões rápidos (`Abrir Pasta`, `Nova Pasta`, `Novo Prontuário`):** crie novas pastas e prontuários com 1 clique diretamente na tela inicial da barra lateral, com indentação hierárquica clara e guias visuais de árvore.
 - **Aviso e barra de espaço livre do pendrive:** verifica o armazenamento logo ao abrir para alertar se houver pouco espaço disponível e exibe uma barra discreta no rodapé com porcentagem e valores livres/totais (com opção de ocultar).
 
 ### 🔐 Segurança, Backup e Visual
