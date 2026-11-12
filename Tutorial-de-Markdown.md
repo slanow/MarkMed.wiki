@@ -1,4 +1,4 @@
-# Tutorial Completo de Markdown (Para Leigos e Médicos)
+# Tutorial Completo de Markdown
 
 O **Markdown** é a forma mais simples, rápida e duradoura de escrever textos no computador. Em vez de você ficar tirando a mão do teclado para clicar em botões como "Negrito", "Títulos" ou "Listas", você usa pequenos símbolos comuns do teclado (como `#`, `*` ou `-`).
 
